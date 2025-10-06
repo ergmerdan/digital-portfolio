@@ -1,0 +1,7 @@
+format: jb-book
+root: analysis_example
+chapters:
+  - file: about_me
+  - file: cv
+  - file: intro
+  - file: citations
